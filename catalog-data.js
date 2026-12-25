@@ -3,7 +3,7 @@
 window.RANDER_CATALOG_DATA = {
   "source": "google-drive-mirror",
   "driveFolderId": "1SFQXzCrRSn4I2ZS-bECrAMjcIIYjAzx6",
-  "generatedAt": "2026-12-25T02:16:29Z",
+  "generatedAt": "2026-12-25T10:02:02Z",
   "totalProducts": 240,
   "categories": [
     {
